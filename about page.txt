@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>About Us</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>About CareerGuide</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="blog.html">Career Tips</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<p>CareerGuide provides career tips, interview preparation guides and skill development advice for students and professionals.</p>
+</div>
+
+</div>
+
+<footer>
+© CareerGuide
+</footer>
+
+</body>
+</html>
